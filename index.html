@@ -28,18 +28,16 @@ nav{display:flex;margin:auto}nav a{padding:12px 13px;text-decoration:none;font-s
 <style>
 #top{padding:0;overflow:hidden;background:radial-gradient(1100px 620px at 50% -8%,#34343a,#17171a 48%,#050506 100%)}
 .hero{text-align:center;padding-top:clamp(132px,15vw,188px);position:relative;z-index:2}h1{font-size:clamp(38px,5.6vw,68px);max-width:15em;margin:auto}.hero p{font-size:clamp(17px,1.6vw,20px);max-width:36em;margin:18px auto 26px;color:#c6c6cd}.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-.stage{position:relative;height:clamp(340px,49vw,720px);margin-top:-10px;perspective:1500px;perspective-origin:50% 10%}.stage::after{content:"";position:absolute;inset:55% -50vw -2px;background:linear-gradient(#05050600 12%,#050506 94%);pointer-events:none}
-.stage>*{position:absolute;transform-style:preserve-3d;transition:transform .35s ease-out;will-change:transform}
-.big{left:3%;top:11%;width:55%;transform:rotateX(calc(15deg + var(--py,0deg))) rotateY(calc(25deg + var(--px,0deg))) rotateZ(1deg)}
-.fan{right:2.5%;top:14%;width:43%;height:100%;transform:rotateX(calc(12deg + var(--py,0deg))) rotateY(calc(-15deg + var(--px,0deg)))}
-.fan .win{position:absolute;width:49%}.fan .win:nth-child(1){left:51%;top:0;transform:translateZ(-150px) rotateZ(4deg)}.fan .win:nth-child(2){left:27%;top:7%;transform:translateZ(-40px) rotateZ(2.5deg)}.fan .win:nth-child(3){left:0;top:15%;transform:translateZ(70px) rotateZ(1deg)}.fan .win:nth-child(3) b,.fan .win:nth-child(2) b{right:auto;left:10px}.fan .win:nth-child(2) b{left:auto;right:10px}
+.stage{position:relative;height:clamp(340px,49vw,720px);margin-top:-10px;perspective:1500px;perspective-origin:50% 10%;overflow:clip}.stage::after{content:"";position:absolute;inset:55% 0 -2px;background:linear-gradient(#05050600 12%,#050506 94%);pointer-events:none}
+.stage img{position:absolute;max-width:none;height:auto;transform:rotateX(var(--py,0deg)) rotateY(var(--px,0deg));transition:transform .35s ease-out;will-change:transform}
+.big{left:-4.353%;top:1.588vw;width:59.353%}.fan{left:53.824%;top:6.882vw;width:43.882%}
 .note{font-size:14px;color:#85858e;text-align:center;margin-top:-10px}
-@media(max-width:700px){.big{width:104%;left:2%;top:9%}.fan{width:94%;top:54%;right:3%}.stage{height:134vw}}
+@media(max-width:700px){.big{left:-2%;top:5vw;width:104%}.fan{left:4%;top:60vw;width:92%}.stage{height:134vw}}
 </style>
 <section id="top">
 <span class="moon" style="width:120px;left:8%;top:17%;transform:rotate(-20deg)" data-moon></span><span class="moon" style="width:78px;left:24%;top:9%;transform:rotate(35deg)" data-moon></span><span class="moon" style="width:150px;right:5%;top:12%;transform:rotate(150deg)" data-moon></span><span class="moon" style="width:70px;right:23%;top:30%;transform:rotate(70deg)" data-moon></span><span class="moon" style="width:96px;left:3%;top:43%;transform:rotate(110deg)" data-moon></span>
 <div class="wrap hero"><h1 data-pl="Bezpieczne miejsce dla devów">A safe place for developers</h1><p data-pl="Notatki, zadania, pliki i czaty AI w jednym zaszyfrowanym sejfie na Twoim komputerze. Zaczynamy od narzędzi do Robloxa, a kolejne są w drodze.">Notes, tasks, files and AI chats in one encrypted vault on your own PC. Roblox tools come first, and more are on the way.</p><div class="cta"><a class="btn w" href="#download" data-pl="Pobierz na Windows">Download for Windows</a><a class="btn" href="#notes" data-pl="Zobacz, co potrafi">See what it does</a></div></div>
-<div class="stage" id="stage"><div class="win big" style="aspect-ratio:2200/1406"><img src="galaxy.webp" width="2200" height="1406" alt="Nexus: notes as stars on the arms of a spiral galaxy"></div><div class="fan"><div class="win " style="aspect-ratio:870/1326"><img src="c-custom.webp" width="870" height="1326" alt="Customize panel with colour themes and a colour picker"></div><div class="win " style="aspect-ratio:900/1371"><img src="c-task.webp" width="900" height="1371" alt="Task list sorted by date"></div><div class="win " style="aspect-ratio:900/1371"><img src="c-note.webp" width="900" height="1371" alt="A note with a game map and a checklist"></div></div></div>
+<div class="stage" id="stage"><img class="big" src="hero-nexus.webp" width="2018" height="1396" alt="Nexus: notes as stars on the arms of a spiral galaxy"><img class="fan" src="hero-cards.webp" width="1492" height="1366" alt="A note with a game map, the task list and the Customize panel"></div>
 <p class="note wrap" data-pl="Prawdziwe ekrany programu z przykładowymi notatkami i filmami.">Real screens of the app, filled with sample notes and videos.</p>
 </section>
 
